@@ -1,0 +1,8 @@
+vendor/
+runs/
+outputs/
+*.pyc
+__pycache__/
+.venv/
+.env
+*.log
